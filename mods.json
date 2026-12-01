@@ -1,5 +1,13 @@
 [
   {
+    "name": "No Asteroids",
+    "ver": "V1.0.13",
+    "img": "no-asteroids",
+    "note": "แปลไทยทั้งเกม 2,309 ข้อความ เมนู HUD บทสอน ร้านค้า อัปเกรด ฉากเปิดเรื่อง ฉากจบ ความสำเร็จ วิทยุ ข่าว คอมพิวเตอร์เก่า ใบแจ้งหนี้ พินัยกรรม แร่ใหม่ โหมดถ่ายภาพ ชุดอวกาศ และ Co-op พร้อมฟอนต์ไทย Chakra Petch และ Noto Sans Thai",
+    "tags": [],
+    "url": "https://www.nexusmods.com/noasteroids/mods/8"
+  },
+  {
     "name": "Burnout Paradise Remastered",
     "ver": "V1.0",
     "img": "burnout-paradise-remastered",
