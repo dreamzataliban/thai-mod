@@ -1,5 +1,13 @@
 [
   {
+    "name": "Burnout Paradise Remastered",
+    "ver": "V1.0",
+    "img": "burnout-paradise-remastered",
+    "note": "ม็อดภาษาไทย ฟอนต์ Sriracha สไตล์ลายมือทั้งเกม และ ช้ตัวอักษรไทยดั้งเดิมของเกมภาคเก่า วางโฟลเดอร์ LANGUAGE ทับในโฟลเดอร์เกม ตั้งภาษา Steam เป็น English (เลือกลงแบบเดียว)",
+    "tags": [],
+    "url": "https://www.nexusmods.com/burnoutparadiseremastered/mods/20"
+  },
+  {
     "name": "No Man's Sky",
     "ver": "V.7.15.1",
     "img": "no-man-s-sky",
