@@ -1,5 +1,15 @@
 [
   {
+    "name": "Subnautica 2",
+    "ver": "V.0.2.0.1",
+    "img": "subnautica-2",
+    "note": "แปลไทยทั้งหมด รวมชื่อตัวละคร ชื่อยาน องค์กร และสถานที่ (เช่น แมนทิส, แทดโพล, โนอา, อัลเทอร์รา) ติดตั้งได้ทีละแบบเท่านั้น",
+    "tags": [
+      "Early Access"
+    ],
+    "url": "https://www.nexusmods.com/subnautica2/mods/555"
+  },
+  {
     "name": "My Time at Portia",
     "ver": "V.2.0.141719",
     "img": "my-time-at-portia",
