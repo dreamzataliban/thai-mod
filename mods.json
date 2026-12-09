@@ -1,5 +1,13 @@
 [
   {
+    "name": "SULFUR",
+    "ver": "V.1.0.7",
+    "img": "sulfur",
+    "note": "แปลไทย ทั้งเมนู ตั้งค่า ปุ่มควบคุม บทสนทนา NPC ทุกตัว ชื่อตัวละคร ไอเทม อาวุธ น้ำมัน คัมภีร์เอนแชนต์ ค่าสถานะ ภารกิจ Achievement คำแนะนำหน้าโหลด โหมด Endless พร้อมฟอนต์ไทยที่สระวรรณยุกต์ไม่ลอย และโลโก้ไทย \"ซัลเฟอร์\"",
+    "tags": [],
+    "url": "https://www.nexusmods.com/sulfur/mods/248"
+  },
+  {
     "name": "Guns of Eschaton",
     "ver": "V.108142",
     "img": "guns-of-eschaton",
