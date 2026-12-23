@@ -1,5 +1,29 @@
 [
   {
+    "name": "NINJA GAIDEN 3 Razor's Edge",
+    "ver": "V1.0.0.2",
+    "img": "ninja-gaiden-3-razor-s-edge",
+    "note": "แปลเมนู คำบรรยาย บทสนทนา อาวุธ นินโป ชุด ทักษะนินจา และหน้าสรุปผล พร้อมโลโก้ไทยและภาพข้อความไทยในเกม ฟอนต์ไทยเข้ากับตัวเกม",
+    "tags": [],
+    "url": "https://www.nexusmods.com/ninjagaidenmastercollection/mods/567"
+  },
+  {
+    "name": "NINJA GAIDEN Σ2",
+    "ver": "V1.0.0.2",
+    "img": "ninja-gaiden-2",
+    "note": "แปลเมนู คำบรรยาย ไอเทม กระบวนท่า ภารกิจ และภาพข้อความในเกม พร้อมโลโก้ไทยและฟอนต์ที่เข้ากับเกม",
+    "tags": [],
+    "url": "https://www.nexusmods.com/ninjagaidenmastercollection/mods/566"
+  },
+  {
+    "name": "NINJA GAIDEN Σ",
+    "ver": "V.1.0.0.4",
+    "img": "ninja-gaiden",
+    "note": "แปลเมนู คำบรรยาย บทสนทนา ไอเทม อาวุธ กระบวนท่า ภารกิจ แผนที่ และโลโก้ พร้อมฟอนต์ไทยเข้ากับเกม",
+    "tags": [],
+    "url": "https://www.nexusmods.com/ninjagaidenmastercollection/mods/565"
+  },
+  {
     "name": "Crimson Desert Enhanced",
     "ver": "V.2.07.03",
     "img": "crimson-desert-enhanced-thai-mod",
